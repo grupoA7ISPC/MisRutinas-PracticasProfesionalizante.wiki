@@ -32,3 +32,11 @@
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106456645/e7d0aa49-416b-4238-ac39-a6cf7b229e99)
 
+## Domingo 28 de Abril:
+* Creamos el repositorio en GitHub.
+* Añadimos Issues.
+* Cada integrante realiza y va terminando sus tareas asignadas. 
+* Actualización de foro grupal en plataforma ISPC.
+
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/55470427/bb8403d8-dc38-4ff8-a76b-e0856b9a76b4)
+
