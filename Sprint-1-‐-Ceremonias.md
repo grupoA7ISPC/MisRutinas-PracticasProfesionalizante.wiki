@@ -16,7 +16,7 @@
 -->
 
 
-## Lunes 5 de Mayo:
+## Viernes 5 de Mayo:
 * Creación de TKs para Sprint 1.
 * Reevaluación de la temática y BD web.
 * Carga de tks en Github y organización.
@@ -24,10 +24,9 @@
 ![screenshot](https://cdn.discordapp.com/attachments/1016399449796395068/1237201077753876591/638506281065024374.png?ex=663ac8cb&is=6639774b&hm=4b80e904e424ce379fa7579852e389458e233e9a1984721609eb85388ed6e9b4&)
 
 
-## Lunes 6 de Mayo:
+## Domingo 6 de Mayo:
 * Asignación de TKs para Sprint 1.
 * Reevaluación de la temática y BD web.
-* ítem
 
 ![Captura de pantalla]![638507195532836779](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/65f54e7e-cdaf-49fe-b6b1-a963fd53827b)
 
