@@ -16,7 +16,7 @@
 -->
 
 
-## Viernes 5 de Mayo:
+## Domingo 5 de Mayo:
 * Creación de TKs para Sprint 1.
 * Reevaluación de la temática y BD web.
 * Carga de tks en Github y organización.
@@ -25,7 +25,7 @@
 
 
 
-## Domingo 6 de Mayo:
+## Lunes 6 de Mayo:
 * Asignación de TKs para Sprint 1.
 * Reevaluación de la temática y BD web.
 
