@@ -31,4 +31,10 @@
 
 ![638507195532836779](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/65f54e7e-cdaf-49fe-b6b1-a963fd53827b)
 
+## Martes 7 de Mayo:
+* Modificación del DER
+* Modificación de BD web
+* Creación de proyecto Django y preparación de entornos de trabajo
+
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106456645/61181323-4279-407b-8320-e5cc90a17827)
 
