@@ -38,3 +38,9 @@
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106456645/61181323-4279-407b-8320-e5cc90a17827)
 
+## Lunes 13 de Mayo:
+* Arreglamos detalles de la documentación según lo discutido.
+* Iniciar la implementación de los nuevos servicios en la parte de frontend, siguiendo el plan establecido.
+
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/55470427/0703d37d-c0c6-49ff-b46e-27bba382f7d7)
+
