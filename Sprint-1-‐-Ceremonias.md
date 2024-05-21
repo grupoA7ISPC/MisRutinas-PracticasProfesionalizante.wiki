@@ -53,3 +53,15 @@
 * Aclaraciones de inconsistencias en el proyecto. 
 
 ![14-5](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106170952/a6574561-2ca7-4132-bf33-e33243353e87)
+
+
+***SPRINT REVIEW***
+## Viernes 17 de mayo : 
+
+* Realizamos una demostración en vivo del producto o las funcionalidades desarrolladas.
+* Mostramos cómo las nuevas características funcionan y cómo se integran con el sistema existente. 
+* Compartimos los desafíos y problemas encontrados durante el sprint. 
+* Analizamos cómo se resolvieron y discutimos posibles mejoras para futuros sprints.
+* El profesor proporcionó feedback detallado sobre el trabajo realizado.
+
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106351197/18f86fcd-95be-4c54-9f25-10731cffad53)
