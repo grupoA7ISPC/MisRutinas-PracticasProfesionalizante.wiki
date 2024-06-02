@@ -18,3 +18,20 @@ Lunes 20 de Mayo
 
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106456645/d1433903-bb07-4877-80a5-5fa3472bd0c6)
+
+
+
+
+Lunes 27 de Mayo
+
+* Se revisaron bugs del emulador Mobile
+* Se reviso la navegabilidad entre Activitys
+* Se crearon nuevas tareas y se subieron al proyecto 
+* Se plantearon mejoras a aplicar a proyectos Mobile
+
+![638529540987551951](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/7bc9d8f8-0f6c-4ed6-b18c-e86667ccbebc)
+
+![638529537552223435](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/63941b5a-13b5-4653-8a1b-9b45acccf49c)
+
+
+
