@@ -34,4 +34,13 @@ Lunes 27 de Mayo
 ![638529537552223435](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/63941b5a-13b5-4653-8a1b-9b45acccf49c)
 
 
+Domingo 02 de Junio
+
+* Revisión de #TK.
+* Reasignación de #TK.
+* Realizamos casos de pruebas.
+* Pull requests logout -> mobile.
+* Pull requests Fix/Clase-CRUD -> web.
+
+![Captura de pantalla 2024-06-03 013024](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/55470427/c4ec3bb7-d6ba-401e-b76b-655040f4d1d1)
 
