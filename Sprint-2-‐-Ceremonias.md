@@ -7,7 +7,7 @@
 ![Captura de pantalla](url)
 -->
 
-Lunes 20 de Mayo
+## Lunes 20 de Mayo
 
 * Se realiza la lectura de rúbricas y tareas de Sprint 2
 * Migración de proyecto Mobile del repositorio anterior al nuevo repositorio 
@@ -22,7 +22,7 @@ Lunes 20 de Mayo
 
 
 
-Lunes 27 de Mayo
+## Lunes 27 de Mayo
 
 * Se revisaron bugs del emulador Mobile
 * Se reviso la navegabilidad entre Activitys
@@ -34,7 +34,7 @@ Lunes 27 de Mayo
 ![638529537552223435](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/63941b5a-13b5-4653-8a1b-9b45acccf49c)
 
 
-Domingo 02 de Junio
+## Domingo 02 de Junio
 
 * Revisión de #TK.
 * Reasignación de #TK.
@@ -48,4 +48,11 @@ Domingo 02 de Junio
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/67152877-8585-4e43-85c5-8643349bea3a)
 
+
+## Lunes 3 de Junio:
+* Revisión de bugs importantes con testing manual.
+* Charla y adaptación de navegabilidad de app mobile.  
+* Revisión de la base de datos.
+
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106170952/ae46c0b1-f50d-4ff9-9097-e30ae81d83c9)
 
