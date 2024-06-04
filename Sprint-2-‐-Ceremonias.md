@@ -44,3 +44,7 @@ Domingo 02 de Junio
 
 ![Captura de pantalla 2024-06-03 013024](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/55470427/c4ec3bb7-d6ba-401e-b76b-655040f4d1d1)
 
+![638530459573522838](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/355a9bf6-e8bf-4404-ba18-8fd5fc3a841e)
+
+
+
