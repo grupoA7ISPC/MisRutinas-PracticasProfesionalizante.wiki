@@ -46,5 +46,6 @@ Domingo 02 de Junio
 
 ![638530459573522838](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/355a9bf6-e8bf-4404-ba18-8fd5fc3a841e)
 
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/67152877-8585-4e43-85c5-8643349bea3a)
 
 
