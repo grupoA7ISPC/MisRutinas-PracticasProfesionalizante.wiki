@@ -5,5 +5,7 @@ MOBILE:
 [Casos de Prueba Mobile.pdf](https://github.com/user-attachments/files/15598558/Casos.de.Prueba.Mobile.pdf)
 
 
-WEB:
+WEB: 
+[Casos de Prueba Web.pdf](https://github.com/user-attachments/files/15600970/Casos.de.Prueba.Web.pdf)
+
 
