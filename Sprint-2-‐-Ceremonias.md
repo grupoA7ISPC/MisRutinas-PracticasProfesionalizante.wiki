@@ -56,3 +56,18 @@
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/106170952/ae46c0b1-f50d-4ff9-9097-e30ae81d83c9)
 
+
+## Viernes 7 de Junio: 
+## Review Sprint 2
+
+* Entrega final de Proyecto MisRutinas
+* Presentación de Aplicación Mobile
+* Muestra de funcionalidades pendientes de Sprint1 respecto a aplicación Web
+
+
+![image](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/5193bb00-e85a-4970-8463-dd7eb731ddc4)
+
+
+![638538222864788520](https://github.com/grupoA7ISPC/MisRutinas-PracticasProfesionalizante/assets/107326897/2e55d9ae-95d4-496e-a19a-5a4bcfad4813)
+
+
